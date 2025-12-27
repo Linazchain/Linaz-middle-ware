@@ -1,0 +1,393 @@
+LINAZ ENV REPORT - Sat Dec 27 14:35:08 UTC 2025
+== Basic system ==
+PWD: /workspaces/Linaz-middle-ware/linaz-protocol
+User: codespace
+Linux codespaces-cca8e1 6.8.0-1030-azure #35~22.04.1-Ubuntu SMP Mon May 26 18:08:30 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+== Git info ==
+--- git status (porcelain) ---
+
+== Node / NPM / Hardhat ==
+v24.11.1
+11.6.2
+11.6.2
+Hardhat CLI (first line):
+2.28.0
+
+== package.json summary ==
+2:  "name": "linaz-protocol",
+3:  "version": "1.0.0",
+6:  "scripts": {
+19:  "devDependencies": {
+49:  "dependencies": {
+--- full package.json ---
+{
+  "name": "linaz-protocol",
+  "version": "1.0.0",
+  "description": "Linaz Protocol - Human-Centric Transaction Safety Layer",
+  "type": "module",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "polygon",
+    "defi"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@chainlink/contracts": "^1.5.0",
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-ignition": "^0.15.16",
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.17",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.2",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@nomicfoundation/ignition-core": "^0.15.15",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@openzeppelin/contracts-upgradeable": "^5.0.0",
+    "@typechain/ethers-v6": "^0.5.0",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/mocha": "^10.0.10",
+    "@uniswap/v3-core": "^1.0.1",
+    "@uniswap/v3-periphery": "^1.4.4",
+    "chai": "^4.3.10",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "prettier": "^3.1.0",
+    "prettier-plugin-solidity": "^1.2.0",
+    "solhint": "^4.0.0",
+    "solidity-coverage": "^0.8.5",
+    "ts-node": "^10.9.2",
+    "typechain": "^8.3.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@maticnetwork/maticjs": "^3.9.6",
+    "@maticnetwork/maticjs-ethers": "^1.1.0",
+    "alchemy-sdk": "^3.0.0",
+    "axios": "^1.6.0",
+    "bcryptjs": "^2.4.3",
+    "bignumber.js": "^9.3.1",
+    "bullmq": "^5.66.3",
+    "cors": "^2.8.5",
+    "dayjs": "^1.11.10",
+    "express": "^4.18.2",
+    "ioredis": "^5.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.3",
+    "uuid": "^9.0.1",
+    "validator": "^13.15.26",
+    "web3": "^4.3.0",
+    "winston": "^3.11.0",
+    "ws": "^8.15.0"
+  }
+}
+
+== Top-level node modules ==
+linaz-protocol@1.0.0 /workspaces/Linaz-middle-ware/linaz-protocol
+├── @chainlink/contracts@1.5.0
+├── @maticnetwork/maticjs-ethers@1.1.0
+├── @maticnetwork/maticjs@3.9.6
+├── @nomicfoundation/hardhat-chai-matchers@2.1.0
+├── @nomicfoundation/hardhat-ethers@3.1.3
+├── @nomicfoundation/hardhat-ignition-ethers@0.15.17
+├── @nomicfoundation/hardhat-ignition@0.15.16
+├── @nomicfoundation/hardhat-network-helpers@1.1.2
+├── @nomicfoundation/hardhat-toolbox@5.0.0
+├── @nomicfoundation/hardhat-verify@2.1.3
+├── @nomicfoundation/ignition-core@0.15.15
+├── @openzeppelin/contracts-upgradeable@5.4.0
+├── @openzeppelin/contracts@5.4.0
+├── @typechain/ethers-v6@0.5.1
+├── @typechain/hardhat@9.1.0
+├── @types/mocha@10.0.10
+├── @uniswap/v3-core@1.0.1
+├── @uniswap/v3-periphery@1.4.4
+├── alchemy-sdk@3.6.5
+├── axios@1.13.2
+├── bcryptjs@2.4.3
+├── bignumber.js@9.3.1
+├── bullmq@5.66.3
+├── chai@4.5.0
+├── cors@2.8.5
+├── dayjs@1.11.19
+├── dotenv@16.6.1
+├── ethers@6.16.0
+├── express@4.22.1
+├── hardhat-gas-reporter@1.0.10
+├── hardhat@2.28.0
+├── ioredis@5.8.2
+├── jsonwebtoken@9.0.3
+├── prettier-plugin-solidity@1.4.3
+├── prettier@3.7.4
+├── socket.io@4.8.3
+├── solhint@4.5.4
+├── solidity-coverage@0.8.17
+├── ts-node@10.9.2
+├── typechain@8.3.2
+├── typescript@5.9.3
+├── uuid@9.0.1
+├── validator@13.15.26
+├── web3@4.16.0
+├── winston@3.19.0
+└── ws@8.18.3
+
+
+== Project layout ==
+=== contracts ===
+contracts/IntentVault.sol
+=== tests ===
+tests/wrap.test.js
+=== scripts ===
+missing
+=== frontend ===
+
+== Solidity pragmas found (contracts/) ==
+contracts/IntentVault.sol:2:pragma solidity ^0.8.20;
+
+== Hardhat config files ==
+-rw-rw-rw- 1 codespace codespace 962 Dec 27 13:47 hardhat.config.js
+
+== Artifacts / cache / build ==
+152K	artifacts
+artifacts/artifacts.d.ts
+artifacts/build-info/27ef9dc7dec0cb2e6c08f26a71223225.json
+16K	cache
+cache/compile-cache.json
+cache/solidity-files-cache.json
+build: missing
+
+== .env keys (values hidden) ==
+POLYGON_RPC_URL
+POLYGON_AMOY_RPC_URL
+PRIVATE_KEY
+POLYGONSCAN_API_KEY
+
+== Common env vars present in environment (names only) ==
+
+== Network / ports (looking for hardhat/rpc) ==
+LISTEN 0      512        127.0.0.1:16635      0.0.0.0:*          
+LISTEN 0      512        127.0.0.1:16634      0.0.0.0:*          
+LISTEN 0      128          0.0.0.0:2222       0.0.0.0:*          
+LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*          
+LISTEN 0      128          0.0.0.0:2000       0.0.0.0:*          
+LISTEN 0      4096       127.0.0.1:43833      0.0.0.0:*          
+LISTEN 0      128             [::]:2222          [::]:*          
+LISTEN 0      128             [::]:2000          [::]:*          
+LISTEN 0      512            [::1]:16635         [::]:*          
+LISTEN 0      512            [::1]:16634         [::]:*          
+
+== Tests and last outputs ==
+tests/wrap.test.js
+
+== Helpful quick checks ==
+Solidity compiler versions used in repo (solc pragma lines):
+./node_modules/@nomicfoundation/solidity-analyzer/README.md:26:  pragma solidity ^0.8.0;
+./node_modules/@nomicfoundation/edr/src/chains/op.rs:161:    pragma solidity ^0.8.0;
+./node_modules/solhint/test/fixtures/order/ordering-correct.js:5:pragma solidity ^0.4.0;
+./node_modules/solhint/test/fixtures/order/ordering-correct.js:63:pragma solidity ^0.5.0;
+./node_modules/solhint/test/fixtures/order/ordering-correct.js:139:pragma solidity ^0.6.0;
+./node_modules/solhint/test/fixtures/best-practises/one-contract-per-file.js:2:    pragma solidity 0.8.0;
+./node_modules/solhint/test/fixtures/best-practises/one-contract-per-file.js:10:    pragma solidity 0.8.0;
+./node_modules/solhint/test/fixtures/best-practises/one-contract-per-file.js:22:    pragma solidity 0.8.0;
+./node_modules/solhint/test/fixtures/best-practises/one-contract-per-file.js:38:    pragma solidity 0.8.0;
+./node_modules/solhint/test/fixtures/best-practises/one-contract-per-file.js:46:    pragma solidity 0.8.0;
+./node_modules/solhint/test/fixtures/best-practises/one-contract-per-file.js:56:    pragma solidity 0.8.0;
+./node_modules/solhint/test/fixtures/miscellaneous/public-function-with-override.js:1:module.exports = `pragma solidity ^0.7.0;
+./node_modules/solhint/test/fixtures/miscellaneous/public-function-no-override.js:1:module.exports = `pragma solidity ^0.7.0;
+./node_modules/solhint/test/rules/deprecations/constructor-syntax.js:11:      'pragma solidity 0.4.22;          ', // 2
+./node_modules/solhint/test/rules/deprecations/constructor-syntax.js:27:      'pragma solidity 0.4.21;          ', // 2
+./node_modules/solhint/test/rules/deprecations/constructor-syntax.js:41:      'pragma solidity 0.4.22;          ', // 2
+./node_modules/solhint/test/rules/deprecations/constructor-syntax.js:55:      'pragma solidity 0.4.21;          ', // 2
+./node_modules/solhint/test/rules/order/imports-on-top.js:23:                pragma solidity 0.4.17;
+./node_modules/solhint/test/rules/order/ordering.js:296:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:316:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:331:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:354:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:372:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:395:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:413:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:434:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/order/ordering.js:466:      pragma solidity ^0.8.0;
+./node_modules/solhint/test/rules/security/compiler-version.js:12:                pragma solidity ^0.4.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:13:                pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:26:              pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:28:              pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:42:                pragma solidity ^0.4.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:43:                pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:56:                pragma solidity ^0.4.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:58:                pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:72:                pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:74:                pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:89:                pragma solidity ^0.4.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:90:                pragma solidity 0.3.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:103:                pragma solidity ^0.4.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:105:                pragma solidity ^0.4.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:117:    const report = linter.processStr('pragma solidity 0.3.4;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:126:    const report = linter.processStr('pragma solidity 0.8.0;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:134:    const report = linter.processStr('pragma solidity ^0.8.0;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:142:    const report = linter.processStr('pragma solidity 0.8.1;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:150:    const report = linter.processStr('pragma solidity ^0.8.2;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:158:    const report = linter.processStr('pragma solidity ^0.8.1;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:166:    const report = linter.processStr('pragma solidity 0.6.0;', {
+./node_modules/solhint/test/rules/security/compiler-version.js:183:      `pragma solidity 0.8.2;
+./node_modules/solhint/test/rules/security/compiler-version.js:195:      `pragma solidity ^0.7.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:210:      `pragma solidity ^0.8.1;
+./node_modules/solhint/test/rules/security/compiler-version.js:225:      `pragma solidity ^0.7.4;
+./node_modules/solhint/test/rules/security/compiler-version.js:240:      `pragma solidity >=0.8.0;
+./node_modules/solhint/test/rules/security/compiler-version.js:254:      `pragma solidity >=0.7.4;
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:51:    const code = `pragma solidity ^0.8.0; import {A} from "./A.sol";`
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:193:        pragma solidity >=0.8.19;
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:208:        pragma solidity >=0.8.19;
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:220:        pragma solidity >=0.8.19 <0.9.0;
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:261:        pragma solidity >=0.8.19;
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:273:        pragma solidity >=0.8.19;
+./node_modules/solhint/test/rules/best-practises/no-unused-import.js:285:        pragma solidity >=0.8.19;
+./node_modules/solhint/test/rules/best-practises/no-global-import.js:31:    const code = `pragma solidity ^0.8.0; import "./A.sol";`
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:10:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:30:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:49:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:67:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:83:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:104:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:120:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:140:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:158:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:179:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:198:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:220:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:238:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:261:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:279:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-small-strings.js:303:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-multitoken1155.js:10:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-multitoken1155.js:31:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-multitoken1155.js:49:    pragma solidity ^0.8.4;
+./node_modules/solhint/test/rules/gas-consumption/gas-custom-errors.js:14:  const versionRegex = /pragma solidity \d+\.\d+\.\d+;/
+./node_modules/solhint/test/rules/gas-consumption/gas-custom-errors.js:16:  return code.replace(versionRegex, `pragma solidity ${newVersion};`)
+./node_modules/solhint/test/common/contract-builder.js:5:      pragma solidity 0.4.4;
+./node_modules/solhint/test/common/contract-builder.js:16:      pragma solidity 0.4.4;
+./node_modules/solhint/test/common/contract-builder.js:46:  return `pragma solidity 0.4.4;
+./node_modules/hardhat/sample-projects/javascript-esm/contracts/Lock.sol:2:pragma solidity ^0.8.28;
+./node_modules/hardhat/sample-projects/typescript-viem/contracts/Lock.sol:2:pragma solidity ^0.8.28;
+./node_modules/hardhat/sample-projects/javascript/contracts/Lock.sol:2:pragma solidity ^0.8.28;
+./node_modules/hardhat/sample-projects/typescript/contracts/Lock.sol:2:pragma solidity ^0.8.28;
+./node_modules/hardhat/console.sol:2:pragma solidity >=0.4.22 <0.9.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/GovernorUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/compatibility/IGovernorCompatibilityBravoUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/compatibility/GovernorCompatibilityBravoUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/TimelockControllerUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/TimelockControllerWith46MigrationUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorProposalThresholdUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/IGovernorTimelockUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorTimelockCompoundUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorTimelockControlUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorPreventLateQuorumUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorVotesUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorVotesCompUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorCountingSimpleUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorVotesQuorumFractionUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/extensions/GovernorSettingsUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/IGovernorUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/utils/IVotesUpgradeable.sol:3:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/governance/utils/VotesUpgradeable.sol:3:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/access/AccessControlCrossChainUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/access/IAccessControlEnumerableUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/access/IAccessControlUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/access/AccessControlUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/access/AccessControlEnumerableUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/proxy/beacon/IBeaconUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/proxy/ERC1967/ERC1967UpgradeUpgradeable.sol:4:pragma solidity ^0.8.2;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/proxy/ClonesUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/UUPSUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:4:pragma solidity ^0.8.2;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1155ReceiverUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1820ImplementerUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC777RecipientUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC3156FlashBorrowerUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1155MetadataURIUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC721ReceiverUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC20MetadataUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/draft-IERC1822Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1363SpenderUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC20Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1271Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1363ReceiverUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC165Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC721MetadataUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC721Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC4626Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC777Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC3156FlashLenderUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC721EnumerableUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1363Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC2981Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/draft-IERC2612Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC777SenderUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1155Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC3156Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/interfaces/IERC1820RegistryUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/polygon/CrossChainEnabledPolygonChildUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/arbitrum/LibArbitrumL2Upgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/arbitrum/CrossChainEnabledArbitrumL1Upgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/arbitrum/LibArbitrumL1Upgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/arbitrum/CrossChainEnabledArbitrumL2Upgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/errorsUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/amb/CrossChainEnabledAMBUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/amb/LibAMBUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/optimism/LibOptimismUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/optimism/CrossChainEnabledOptimismUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/crosschain/CrossChainEnabledUpgradeable.sol:4:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/security/PausableUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/security/PullPaymentUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/polygon/IFxMessageProcessorUpgradeable.sol:3:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/arbitrum/IMessageProviderUpgradeable.sol:20:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/arbitrum/IArbSysUpgradeable.sol:3:pragma solidity >=0.4.21 <0.9.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/arbitrum/IBridgeUpgradeable.sol:20:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/arbitrum/IOutboxUpgradeable.sol:20:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/arbitrum/IInboxUpgradeable.sol:20:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/compound/ICompoundTimelockUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/amb/IAMBUpgradeable.sol:3:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/vendor/optimism/ICrossDomainMessengerUpgradeable.sol:3:pragma solidity >0.5.0 <0.9.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/math/MathUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/math/SafeCastUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/math/SignedMathUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/math/SignedSafeMathUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/math/SafeMathUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/structs/EnumerableSetUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/structs/BitMapsUpgradeable.sol:3:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/structs/EnumerableMapUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/structs/DoubleEndedQueueUpgradeable.sol:3:pragma solidity ^0.8.4;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/CountersUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/ArraysUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/CheckpointsUpgradeable.sol:3:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/StringsUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/StorageSlotUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/escrow/EscrowUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/escrow/RefundEscrowUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/escrow/ConditionalEscrowUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/MulticallUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/Base64Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/IERC1820ImplementerUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165CheckerUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC165StorageUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/IERC165Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/ERC1820ImplementerUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/introspection/IERC1820RegistryUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/Create2Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/TimersUpgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol:4:pragma solidity ^0.8.1;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/cryptography/draft-EIP712Upgradeable.sol:4:pragma solidity ^0.8.0;
+./node_modules/@arbitrum/nitro-contracts/node_modules/@openzeppelin/contracts-upgradeable/utils/cryptography/ECDSAUpgradeable.sol:4:pragma solidity ^0.8.0;
+
