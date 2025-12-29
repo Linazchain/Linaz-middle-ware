@@ -1,0 +1,10 @@
+Linaz is an intelligent transaction safety layer that intercepts, simulates, and protects crypto transactions by default.
+
+NON-NEGOTIABLES:
+1. We do NOT build everything at once
+2. We ship protection first, intelligence second, decentralization last
+3. First success = one real transaction protected on a public testnet
+
+FEATURES TO BUILD: 32
+STATUS: IN PROGRESS
+CURRENT: Setting up architecture
