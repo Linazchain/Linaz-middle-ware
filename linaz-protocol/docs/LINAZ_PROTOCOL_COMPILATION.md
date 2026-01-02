@@ -2,7 +2,7 @@
 
 **Repository:** Linaz Middleware / linaz-protocol
 
-**Compilation Date:** Fri Jan  2 14:04:56 CAT 2026
+**Compilation Date:** Fri Jan  2 14:13:11 CAT 2026
 
 ---
 
