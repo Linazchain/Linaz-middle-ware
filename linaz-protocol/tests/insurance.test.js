@@ -17,7 +17,7 @@ describe("LinazInsurance", function() {
   
   it("Should allow purchasing coverage", async function() {
     const amount = hre.ethers.parseEther("1.0");
-    await vault.connect(user1).wrapAndSend(user2.address, { value: amount });
+    await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: amount });
     
     const premium = hre.ethers.parseEther("0.02"); // 2%
     await insurance.connect(user1).purchaseCoverage(1, { value: premium });
@@ -29,7 +29,7 @@ describe("LinazInsurance", function() {
   
   it("Should allow claiming insurance on frozen transaction", async function() {
     const amount = hre.ethers.parseEther("1.0");
-    await vault.connect(user1).wrapAndSend(user2.address, { value: amount });
+    await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: amount });
     
     const premium = hre.ethers.parseEther("0.02");
     await insurance.connect(user1).purchaseCoverage(1, { value: premium });
@@ -50,7 +50,7 @@ describe("LinazInsurance", function() {
   
   it("Should allow claiming after 24h if recipient doesn't claim", async function() {
     const amount = hre.ethers.parseEther("1.0");
-    await vault.connect(user1).wrapAndSend(user2.address, { value: amount });
+    await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: amount });
     
     const premium = hre.ethers.parseEther("0.02");
     await insurance.connect(user1).purchaseCoverage(1, { value: premium });
@@ -70,7 +70,7 @@ describe("LinazInsurance", function() {
   
   it("Should fail if premium is too low", async function() {
     const amount = hre.ethers.parseEther("1.0");
-    await vault.connect(user1).wrapAndSend(user2.address, { value: amount });
+    await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: amount });
     
     const lowPremium = hre.ethers.parseEther("0.01");
     await expect(

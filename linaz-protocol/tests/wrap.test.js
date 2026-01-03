@@ -14,7 +14,7 @@ describe("IntentVault - Wrap", function() {
   it("Should wrap and send ETH", async function() {
     const amount = hre.ethers.parseEther("1.0");
     
-    const tx = await vault.connect(user1).wrapAndSend(user2.address, { value: amount });
+    const tx = await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: amount });
     await tx.wait();
     
     const transaction = await vault.getTransaction(1);
@@ -28,7 +28,7 @@ describe("IntentVault - Wrap", function() {
   it("Should set maturity instantly for small amounts", async function() {
     const smallAmount = hre.ethers.parseEther("0.05");
     
-    await vault.connect(user1).wrapAndSend(user2.address, { value: smallAmount });
+    await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: smallAmount });
     
     const transaction = await vault.getTransaction(1);
     const currentTime = (await hre.ethers.provider.getBlock('latest')).timestamp;
@@ -39,7 +39,7 @@ describe("IntentVault - Wrap", function() {
   it("Should set maturity delay for large amounts", async function() {
     const largeAmount = hre.ethers.parseEther("1.0");
     
-    await vault.connect(user1).wrapAndSend(user2.address, { value: largeAmount });
+    await vault.connect(user1).wrapAndSend(user2.address, "0x0000000000000000000000000000000000000000000000000000000000000000", { value: largeAmount });
     
     const transaction = await vault.getTransaction(1);
     const currentTime = (await hre.ethers.provider.getBlock('latest')).timestamp;

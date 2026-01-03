@@ -1,11 +1,16 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
+import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
 
-contract FloatingCoin is ERC20 {
+contract FloatingCoin is ERC20, ReentrancyGuard {
     uint256 public constant GROWTH_RATE = 1; // 1% per period
     uint256 public constant GROWTH_PERIOD = 30 days;
+    uint256 public lastRedemptionWindow;
+    uint256 public redeemedInWindow;
+    uint256 public constant MAX_WINDOW_REDEEM = 10;
+    bool public cooling;
     
     struct Deposit {
         uint256 amount;

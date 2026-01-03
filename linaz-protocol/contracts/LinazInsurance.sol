@@ -1,9 +1,11 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
+import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 import "./IntentVault.sol";
 
-contract LinazInsurance {
+import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+contract LinazInsurance is ReentrancyGuard {
     IntentVault public vault;
     
     struct Coverage {
@@ -76,6 +78,7 @@ contract LinazInsurance {
         
         IntentVault.Transaction memory txn = vault.getTransaction(coverage.txId);
         
+        
         require(
             txn.state == IntentVault.TransactionState.FROZEN ||
             (block.timestamp > txn.maturityTime + 24 hours && txn.state == IntentVault.TransactionState.LOCKED),
@@ -86,6 +89,9 @@ contract LinazInsurance {
         coverage.active = false;
         insurancePool -= coverage.coverageAmount;
         
+        coverage.claimed = true;
+        coverage.active = false;
+        insurancePool -= coverage.coverageAmount;
         (bool success, ) = payable(coverage.insured).call{value: coverage.coverageAmount}("");
         require(success, "Insurance payout failed");
         

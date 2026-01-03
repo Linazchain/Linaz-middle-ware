@@ -1,0 +1,4 @@
+digraph "" {
+c362_IntentVault[shape="box"label=< <TABLE border="0"><TR><TD align="center"><B>IntentVault</B></TD></TR><TR><TD align="left"><I>Public Functions:</I></TD></TR><TR><TD align="left">    wrapAndSend(address)</TD></TR><TR><TD align="left">    claim(uint256)</TD></TR><TR><TD align="left">    reverse(uint256)</TD></TR><TR><TD align="left">    freeze(uint256)</TD></TR><TR><TD align="left">    getTransaction(uint256)</TD></TR><TR><TD align="left"><I>Public Variables:</I></TD></TR><TR><TD align="left">    txCounter</TD></TR><TR><TD align="left">    transactions</TD></TR><TR><TD align="left">    SMALL_TX_THRESHOLD</TD></TR><TR><TD align="left">    MATURITY_DELAY</TD></TR></TABLE> >];
+
+}
