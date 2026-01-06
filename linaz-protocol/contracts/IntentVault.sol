@@ -1,113 +1,100 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
-import "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 
-contract IntentVault is ReentrancyGuard {
-    enum TransactionState {
-        LOCKED,
-        CLAIMED,
-        REVERSED,
-        FROZEN
-    }
-    
-    struct Transaction {
+import "@openzeppelin/contracts/access/Ownable.sol";
+
+contract IntentVault is Ownable {
+    uint256 public totalRevenue;
+    uint256 public intentCount;
+
+    struct IntentTxn {
         address sender;
         address recipient;
-        bytes32 intentHash;
         uint256 amount;
-        uint256 maturityTime;
-        TransactionState state;
+        bytes32 secretHash;
+        bool claimed;
+        bool reversed;
     }
-    
-    uint256 public txCounter;
-    mapping(uint256 => Transaction) public transactions;
-    
-    uint256 public constant SMALL_TX_THRESHOLD = 0.1 ether;
-    uint256 public constant MATURITY_DELAY = 24 hours;
-    
-    event TransactionCreated(uint256 indexed txId, address indexed sender, address indexed recipient, uint256 amount);
-    event TransactionClaimed(uint256 indexed txId);
-    event TransactionReversed(uint256 indexed txId);
-    event TransactionFrozen(uint256 indexed txId);
-    
-    function wrapAndSend(address recipient, bytes32 intentHash) external payable returns (uint256) {
-        require(msg.value > 0, "Amount must be greater than 0");
+
+    mapping(uint256 => IntentTxn) public intents;
+
+    event IntentCreated(
+        uint256 indexed intentId,
+        address indexed sender,
+        address indexed recipient,
+        uint256 amount,
+        bytes32 secretHash
+    );
+
+    event TransactionClaimed(
+        uint256 indexed intentId,
+        address indexed recipient,
+        uint256 amount
+    );
+
+    constructor() Ownable(msg.sender) {}
+
+    function _applyRevenueFee(uint256 amount) internal pure returns (uint256) {
+        return (amount * 10) / 10000;
+    }
+
+    function deposit() external payable {
+        uint256 fee = _applyRevenueFee(msg.value);
+        totalRevenue += fee;
+    }
+
+    function withdrawRevenue() external onlyOwner {
+        uint256 amount = totalRevenue;
+        totalRevenue = 0;
+        payable(owner()).transfer(amount);
+    }
+
+    function wrapAndSend(
+        address recipient,
+        bytes32 secretHash
+    ) external payable returns (uint256) {
+        require(msg.value > 0, "No value sent");
         require(recipient != address(0), "Invalid recipient");
-        require(recipient != msg.sender, "Cannot send to yourself");
-        
-        txCounter++;
-        uint256 txId = txCounter;
-        
-        uint256 maturityTime;
-        if (msg.value < SMALL_TX_THRESHOLD) {
-            maturityTime = block.timestamp;
-        } else {
-            maturityTime = block.timestamp + MATURITY_DELAY;
-        }
-        
-        transactions[txId] = Transaction({
-            
+
+        uint256 fee = _applyRevenueFee(msg.value);
+        uint256 amountAfterFee = msg.value - fee;
+        totalRevenue += fee;
+
+        intentCount += 1;
+        intents[intentCount] = IntentTxn({
             sender: msg.sender,
             recipient: recipient,
-            amount: msg.value,
-            maturityTime: maturityTime,
-            state: TransactionState.LOCKED,
-            intentHash: intentHash
+            amount: amountAfterFee,
+            secretHash: secretHash,
+            claimed: false,
+            reversed: false
         });
-        
-        emit TransactionCreated(txId, msg.sender, recipient, msg.value);
-        
-        return txId;
-    }
-    
-    function claim(uint256 txId, bytes32 secret) external nonReentrant {
-        Transaction storage txn = transactions[txId];
-        require(txn.amount > 0, "Transaction does not exist");
-        require(msg.sender == txn.recipient, "Only recipient can claim");
-        require(block.timestamp >= txn.maturityTime, "Transaction not yet mature");
-        require(txn.state == TransactionState.LOCKED, "Invalid state");
-        require(keccak256(abi.encodePacked(secret)) == txn.intentHash, "Invalid intent proof");
 
-        txn.state = TransactionState.CLAIMED;
-        uint256 amount = txn.amount;
-        txn.amount = 0;
-        emit TransactionClaimed(txId);
-
-        (bool success, ) = payable(txn.recipient).call{value: amount}("");
-        require(success, "Transfer failed");
-    }
-    function reverse(uint256 txId) external {
-        Transaction storage txn = transactions[txId];
-        
-        require(txn.amount > 0, "Transaction does not exist");
-        require(msg.sender == txn.sender, "Only sender can reverse");
-        require(block.timestamp < txn.maturityTime, "Cannot reverse after maturity");
-        require(txn.state == TransactionState.LOCKED, "Transaction not in LOCKED state");
-        
-        txn.state = TransactionState.REVERSED;
-        
-        (bool success, ) = payable(txn.sender).call{value: txn.amount}("");
-        require(success, "Transfer failed");
-        
-        emit TransactionReversed(txId);
-    }
-    
-    function freeze(uint256 txId) external {
-        Transaction storage txn = transactions[txId];
-        
-        require(txn.amount > 0, "Transaction does not exist");
-        require(msg.sender == txn.sender, "Only sender can freeze");
-        require(
-            txn.state == TransactionState.LOCKED,
-            "Can only freeze LOCKED transactions"
+        emit IntentCreated(
+            intentCount,
+            msg.sender,
+            recipient,
+            amountAfterFee,
+            secretHash
         );
-        
-        txn.state = TransactionState.FROZEN;
-        
-        emit TransactionFrozen(txId);
+
+        return intentCount;
     }
-    
-    function getTransaction(uint256 txId) external view returns (Transaction memory) {
-        return transactions[txId];
+
+    function claim(uint256 intentId, bytes32 secret) external {
+        IntentTxn storage intent = intents[intentId];
+
+        require(!intent.claimed, "Already claimed");
+        require(!intent.reversed, "Intent reversed");
+        require(intent.recipient == msg.sender, "Not recipient");
+        require(
+            keccak256(abi.encodePacked(secret)) == intent.secretHash,
+            "Invalid intent proof"
+        );
+
+        intent.claimed = true;
+        payable(intent.recipient).transfer(intent.amount);
+
+        emit TransactionClaimed(intentId, intent.recipient, intent.amount);
     }
 }
