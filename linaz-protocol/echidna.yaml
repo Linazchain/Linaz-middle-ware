@@ -1,0 +1,4 @@
+testMode: assertion
+corpusDir: echidna-corpus
+shrinkLimit: 5000
+maxTimeDelay: 0
