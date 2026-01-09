@@ -1,0 +1,223 @@
+{
+  "timestamp": "2026-01-09T08:12:25.784Z",
+  "chain": "Polygon Mainnet (137)",
+  "deployer": "0x1a09f5DF7aDF4299B7b9ac35ED049ee952C717ad",
+  "sections": {
+    "sourceFreeze": {
+      "commitHash": "6175029a145c6f9892ebd1d81b251892ac36219c",
+      "branch": "mainnet-hardening",
+      "compilerVersion": "0.8.24",
+      "artifactHashes": {
+        "IntentVault": "a8b0e3970f2731ee",
+        "FloatingCoin": "3462db94da58d953",
+        "LinazInsurance": "597db13121f6dfcd",
+        "CrossChainTrace": "77534c38ede317ec",
+        "DestinationConfirmation": "8c309fdeddafed6b",
+        "DynamicDelay": "91cbc3126676c00f",
+        "EmergencyBrake": "8c073eabeccf703a",
+        "HumanReadableAddress": "a68dc7d7bec1133a",
+        "NameBehaviorBinding": "3cd3c01dd4cf8fc3",
+        "KillSwitch": "c1755d43b3b90b7a",
+        "ReputationSystem": "f4ecac1b28ba60bc",
+        "ScammerCost": "aaade6153b445506",
+        "TrustClasses": "821e1bc26490eb7c",
+        "LinazNameRegistry": "0c2c8cdc07c11397",
+        "MaliciousRegistry": "0cebd0531e468d1e",
+        "RevenueController": "976e712f6fcc3db6"
+      }
+    },
+    "deployment": {
+      "totalContracts": 16,
+      "totalBytecode": 49264,
+      "contracts": {
+        "IntentVault": {
+          "address": "0xbe1Ef3859999dE56C5cd5e8a946f420c7c58D7e9",
+          "deployed": true,
+          "codeSize": 4616,
+          "category": "core"
+        },
+        "FloatingCoin": {
+          "address": "0x50c7407115dC99CB645FD551518D779174cd945F",
+          "deployed": true,
+          "codeSize": 4742,
+          "category": "core"
+        },
+        "LinazInsurance": {
+          "address": "0x97C952cd5cB05159342f5cF8e56a6D5cd3193542",
+          "deployed": true,
+          "codeSize": 1265,
+          "category": "core"
+        },
+        "CrossChainTrace": {
+          "address": "0x97c74bc6411F1ea7864Cbce0CB10894cB2d6Dc52",
+          "deployed": true,
+          "codeSize": 2077,
+          "category": "features"
+        },
+        "DestinationConfirmation": {
+          "address": "0x5303b24CE0830fCcE92cA3B345F9409907327B9c",
+          "deployed": true,
+          "codeSize": 3753,
+          "category": "features"
+        },
+        "DynamicDelay": {
+          "address": "0x7Be40860b15fcf70BBD35495cAed729884590177",
+          "deployed": true,
+          "codeSize": 703,
+          "category": "features"
+        },
+        "EmergencyBrake": {
+          "address": "0xCbE8D881c6504b29E1Ea8E6Ebcd140466Ac0bd9D",
+          "deployed": true,
+          "codeSize": 2680,
+          "category": "features"
+        },
+        "HumanReadableAddress": {
+          "address": "0x83680e573251A96CEC410597D3a2B215ad4B7464",
+          "deployed": true,
+          "codeSize": 6459,
+          "category": "features"
+        },
+        "NameBehaviorBinding": {
+          "address": "0xc1ae988505DB1421B6e19566FFbb669CA6C0a072",
+          "deployed": true,
+          "codeSize": 9531,
+          "category": "features"
+        },
+        "KillSwitch": {
+          "address": "0xa2dB61A81e2834eb7986663d747fb4f21c611623",
+          "deployed": true,
+          "codeSize": 755,
+          "category": "features"
+        },
+        "ReputationSystem": {
+          "address": "0xE46BdfF51E0996903EEdBa42Ab4c322b1faCcDFc",
+          "deployed": true,
+          "codeSize": 1390,
+          "category": "features"
+        },
+        "ScammerCost": {
+          "address": "0x4577d0584Ee9e2339Fa5EF11863cF038F3F75995",
+          "deployed": true,
+          "codeSize": 926,
+          "category": "features"
+        },
+        "TrustClasses": {
+          "address": "0xE0575E29d5bD692244659A9bEd641eD7342Ee60D",
+          "deployed": true,
+          "codeSize": 1584,
+          "category": "features"
+        },
+        "LinazNameRegistry": {
+          "address": "0x18cE946a7B0B19A0eC8ba15D3892A25C8539907A",
+          "deployed": true,
+          "codeSize": 6113,
+          "category": "supporting"
+        },
+        "MaliciousRegistry": {
+          "address": "0x615cea93330370B086856286E5C06746943bd2F5",
+          "deployed": true,
+          "codeSize": 1043,
+          "category": "supporting"
+        },
+        "RevenueController": {
+          "address": "0x30b09b5D87f1d476BE3bAE34e804f070954FF197",
+          "deployed": true,
+          "codeSize": 1627,
+          "category": "supporting"
+        }
+      }
+    },
+    "authority": {
+      "map": [
+        {
+          "contract": "KillSwitch",
+          "function": "activateKillSwitch()",
+          "authority": "0x1a09f5DF7aDF4299B7b9ac35ED049ee952C717ad",
+          "status": "ACTIVE"
+        },
+        {
+          "contract": "MaliciousRegistry",
+          "function": "blacklist(address)",
+          "authority": "0x1a09f5DF7aDF4299B7b9ac35ED049ee952C717ad"
+        }
+      ],
+      "deployer": "0x1a09f5DF7aDF4299B7b9ac35ED049ee952C717ad",
+      "contractBalances": {
+        "vault": "0.0",
+        "floatingCoin": "0.0",
+        "insurance": "0.0"
+      }
+    },
+    "governance": {
+      "upgradeability": "NONE - Immutable",
+      "proxyPattern": false,
+      "killSwitchPresent": true,
+      "risk": "KillSwitch admin is single point of control"
+    },
+    "economics": {
+      "floatingCoin": {
+        "totalSupply": "1000000.0",
+        "contractBalance": "0.0",
+        "backingRatio": "0%",
+        "fullyBacked": false
+      },
+      "insurance": {
+        "balance": "0.0",
+        "premiumRate": "2%",
+        "funded": false
+      }
+    },
+    "stateMachine": {
+      "intentVault": [
+        "LOCKED",
+        "CLAIMED",
+        "REVERSED",
+        "FROZEN"
+      ],
+      "floatingCoin": [
+        "active",
+        "inactive"
+      ],
+      "orphanStates": "None"
+    },
+    "emergency": {
+      "killSwitch": {
+        "address": "0xa2dB61A81e2834eb7986663d747fb4f21c611623",
+        "paused": false,
+        "admin": "0x1a09f5DF7aDF4299B7b9ac35ED049ee952C717ad",
+        "scope": "Global protocol pause"
+      },
+      "emergencyBrake": {
+        "address": "0xCbE8D881c6504b29E1Ea8E6Ebcd140466Ac0bd9D",
+        "scope": "Per-transaction freeze"
+      }
+    },
+    "cryptography": {
+      "hashFunction": "keccak256",
+      "secretFormat": "bytes32",
+      "replayProtection": true
+    },
+    "events": {
+      "coverage": "Complete",
+      "indexed": true
+    }
+  },
+  "summary": {
+    "passed": [
+      "All contracts deployed",
+      "Bytecode verified",
+      "No proxy patterns",
+      "State machines complete",
+      "Emergency systems present"
+    ],
+    "warnings": [
+      "Insurance pool empty",
+      "KillSwitch centralized to deployer"
+    ],
+    "criticalIssues": [
+      "FloatingCoin UNDERCOLLATERALIZED"
+    ],
+    "status": "REQUIRES ATTENTION"
+  }
+}
